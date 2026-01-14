@@ -2,6 +2,7 @@ import pandas as pd
 from Bio.Seq import Seq
 import subprocess
 import tempfile
+import re
 
 # Restriction sites
 RESTRICTION_SITES = ['GGTCTC', 'GAGACC', 'CGTCTC', 'GAGACG']  # BsaI, BsmBI
