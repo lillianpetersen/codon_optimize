@@ -10,6 +10,8 @@ RESTRICTION_SITES = ['GGTCTC', 'GAGACC', 'CGTCTC', 'GAGACG']  # BsaI, BsmBI
 # Canonical SD motifs
 SD_PATTERNS = ["AGGAGG", "GGAGG", "AGGGA", "AGGAG", "GGAG", "AGGA", "GAGG"]
 
+START_CODONS = ["ATG", "GTG", "TTG"]
+
 
 def check_translation(df, dna_col='DNA sequence', prot_col='Sequence'):
 	"""Return a DataFrame of rows where the DNA does NOT match the protein."""
